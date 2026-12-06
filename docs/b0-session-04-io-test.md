@@ -63,4 +63,5 @@ bit of byte 1 (`%IX1.0`). Always take the address from the I/O Mapping tab.
 
 ## Status
 
-I/O test complete. Next: Session 05.
+I/O test complete. Next: Session 06. Session 05 (Git workflow: branches,
+merge, push and history) was already covered in Session 01.
