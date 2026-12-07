@@ -16,7 +16,7 @@ SoMachine simulator. Hardware evidence is added later.
 | # | Topic | Status | Notes |
 | --- | --- | --- | --- |
 | 06 | Scan cycle | Done | [notes](b1-session-06-scan-cycle.md) |
-| 07 | Variables, IEC data types and POU | Pending | |
+| 07 | Variables, IEC data types and POU | Done | [notes](b1-session-07-variables-pou.md) |
 | 08 | Ladder: contacts, coils, latching | Pending | |
 | 09 | Timers (TON, TOF, TP) | Pending | |
 | 10 | Timers practice | Pending | |
