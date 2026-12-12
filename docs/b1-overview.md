@@ -19,7 +19,7 @@ SoMachine simulator. Hardware evidence is added later.
 | 07 | Variables, IEC data types and POU | Done | [notes](b1-session-07-variables-pou.md) |
 | 08 | Ladder: contacts, coils, latching | Done | [notes](b1-session-08-ladder-basics.md) |
 | 09 | Timers (TON, TOF, TP) | Done | [notes](b1-session-09-timers.md) |
-| 10 | Timers practice | Pending | |
+| 10 | Timers practice | Done | [notes](b1-session-10-timers-practice.md) |
 | 11 | Counters (CTU, CTD) | Pending | |
 | 12 | ST basics: assignments and IF | Pending | |
 | 13 | ST: CASE, rewrite session 08 logic in ST | Pending | |
